@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio Progect\\LAB\\laba 14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A02F1584-ABED-4A15-862A-1EFF881187D5}|laba 14\\laba 14.vcxproj|D:\\Visual Studio Progect\\LAB\\laba 14\\laba 14\\LABA14.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{A02F1584-ABED-4A15-862A-1EFF881187D5}|laba 14\\laba 14.vcxproj|solutionrelative:laba 14\\LABA14.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LABA14.c",
+              "DocumentMoniker": "D:\\Visual Studio Progect\\LAB\\laba 14\\laba 14\\LABA14.c",
+              "RelativeDocumentMoniker": "laba 14\\LABA14.c",
+              "ToolTip": "D:\\Visual Studio Progect\\LAB\\laba 14\\laba 14\\LABA14.c",
+              "RelativeToolTip": "laba 14\\LABA14.c",
+              "ViewState": "AgIAAAEBAAAAeOj0vJvVvwUBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2026-12-01T19:37:48.511Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
